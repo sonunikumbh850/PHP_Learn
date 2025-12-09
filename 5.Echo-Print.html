@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PHP Learn - Echo and Print</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-100 text-gray-800">
+    <div class="max-w-4xl mx-auto p-4 sm:p-6 lg:p-10">
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-[#4F5B93] mb-8">
+        PHP Echo and Print
+      </h1>
+
+      <p class="text-lg sm:text-xl leading-relaxed mb-6">
+        In PHP, data can be output to the screen using <code>echo</code> or <code>print</code>. 
+        The differences are minor: <code>echo</code> has no return value and can take multiple parameters, 
+        while <code>print</code> returns 1 and accepts only one argument. Additionally, <code>echo</code> is slightly faster than <code>print</code>.
+      </p>
+
+      <h2 class="text-2xl font-semibold mb-4">Using <code>echo</code></h2>
+      <p class="mb-2">Examples:</p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+echo 'Hello';
+echo("Hello");
+      </pre>
+
+      <p class="mb-6">Outputting text with HTML markup and multiple parameters:</p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+echo "&lt;h2&gt;PHP is Fun!&lt;/h2&gt;";
+echo "Hello world!&lt;br&gt;";
+echo "I'm about to learn PHP!&lt;br&gt;";
+echo "This ", "string ", "was ", "made ", "with multiple parameters.";
+      </pre>
+
+      <p class="mb-6">Outputting text with variables:</p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$txt1 = "Learn PHP";
+$txt2 = "W3Schools.com";
+
+echo "&lt;h2&gt;$txt1&lt;/h2&gt;";
+echo "&lt;p&gt;Study PHP at $txt2&lt;/p&gt;";
+      </pre>
+
+      <p class="mb-6">
+        Double quotes allow variables to be embedded directly, while single quotes require concatenation with the <code>.</code> operator:
+      </p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+echo '&lt;h2&gt;' . $txt1 . '&lt;/h2&gt;';
+echo '&lt;p&gt;Study PHP at ' . $txt2 . '&lt;/p&gt;';
+      </pre>
+
+      <h2 class="text-2xl font-semibold mb-4">Using <code>print</code></h2>
+      <p class="mb-2">Examples:</p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+print "Hello";
+print("Hello");
+      </pre>
+
+      <p class="mb-6">Outputting text with HTML markup:</p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+print "&lt;h2&gt;PHP is Fun!&lt;/h2&gt;";
+print "Hello world!&lt;br&gt;";
+print "I'm about to learn PHP!";
+      </pre>
+
+      <p class="mb-6">Outputting text with variables:</p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$txt1 = "Learn PHP";
+$txt2 = "W3Schools.com";
+
+print "&lt;h2&gt;$txt1&lt;/h2&gt;";
+print "&lt;p&gt;Study PHP at $txt2&lt;/p&gt;";
+      </pre>
+
+      <p class="mb-6">
+        Double quotes allow direct variable inclusion, while single quotes require concatenation:
+      </p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+print '&lt;h2&gt;' . $txt1 . '&lt;/h2&gt;';
+print '&lt;p&gt;Study PHP at ' . $txt2 . '&lt;/p&gt;';
+      </pre>
+
+    </div>
+  </body>
+</html>

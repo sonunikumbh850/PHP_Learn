@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PHP Learn - Data Types</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-100 text-gray-800">
+    <div class="max-w-4xl mx-auto p-4 sm:p-6 lg:p-10">
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-[#4F5B93] mb-8">
+        PHP Data Types
+      </h1>
+
+      <p class="text-lg sm:text-xl leading-relaxed mb-6">
+        PHP variables can store different types of data, each with specific uses. PHP supports data types such as:
+        <code>string</code> (text), <code>int</code> (whole numbers), <code>float</code> (decimal numbers),
+        <code>bool</code> (true/false), <code>array</code> (multiple values), <code>object</code> (objects),
+        <code>null</code> (empty variables), and <code>resource</code> (references to external resources).
+      </p>
+
+      <h2 class="text-2xl font-semibold mb-4">Using <code>var_dump()</code></h2>
+      <p class="mb-2">Example:</p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = 5;
+var_dump($x); // int(5)
+      </pre>
+
+      <h2 class="text-2xl font-semibold mb-4">String</h2>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = 'Hello world!';
+var_dump($x);
+      </pre>
+
+      <h2 class="text-2xl font-semibold mb-4">Integer</h2>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = 5985;
+var_dump($x);
+      </pre>
+
+      <h2 class="text-2xl font-semibold mb-4">Float</h2>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = 10.365;
+var_dump($x);
+      </pre>
+
+      <h2 class="text-2xl font-semibold mb-4">Boolean</h2>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = true;
+var_dump($x);
+      </pre>
+
+      <h2 class="text-2xl font-semibold mb-4">Array</h2>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$cars = array("Volvo","BMW","Toyota");
+var_dump($cars);
+      </pre>
+
+      <h2 class="text-2xl font-semibold mb-4">Object</h2>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+class Car {
+  public $color;
+  public $model;
+
+  public function __construct($color, $model) {
+    $this->color = $color;
+    $this->model = $model;
+  }
+
+  public function message() {
+    return "My car is a " . $this->color . " " . $this->model . "!";
+  }
+}
+
+$myCar = new Car("red", "Volvo");
+var_dump($myCar);
+      </pre>
+
+      <h2 class="text-2xl font-semibold mb-4">NULL</h2>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = "Hello world!";
+$x = null;
+var_dump($x);
+      </pre>
+
+      <h2 class="text-2xl font-semibold mb-4">Type Changing</h2>
+      <p class="mb-2">Automatic type change:</p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = 5;
+var_dump($x);
+
+$x = "Hello";
+var_dump($x);
+      </pre>
+
+      <p class="mb-2">Type casting:</p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = 5;
+$x = (string) $x;
+var_dump($x);
+      </pre>
+
+    </div>
+  </body>
+</html>

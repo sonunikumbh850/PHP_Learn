@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PHP Learn - Comments</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-100 text-gray-800">
+    <div class="max-w-4xl mx-auto p-4 sm:p-6 lg:p-10">
+      
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-[#4F5B93] mb-8">
+        PHP Comments
+      </h1>
+
+      <p class="text-lg sm:text-xl leading-relaxed mb-6">
+        Comments in PHP are ignored by the server and are meant for human readers. 
+        They help explain your code, remind you of logic, or temporarily disable 
+        parts of your script for testing. PHP supports:
+      </p>
+
+      <ul class="list-disc list-inside mb-6">
+        <li><strong>Single-line comments</strong> (start with <code>//</code> or <code>#</code>)</li>
+        <li><strong>Multi-line comments</strong> (start with <code>/*</code> and end with <code>*/</code>)</li>
+      </ul>
+
+      <h2 class="text-2xl font-semibold mb-4">Single-Line Comments</h2>
+
+      <p class="mb-2">Examples of single-line comments:</p>
+
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+// This is a single-line comment
+# This is also a single-line comment
+      </pre>
+
+      <p class="mb-2">Using single-line comments to explain code:</p>
+
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+// Output a welcome message
+echo 'Welcome Home!';
+      </pre>
+
+      <p class="mb-2">Using single-line comments to temporarily disable code:</p>
+
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+// echo 'Welcome Home!';
+      </pre>
+
+      <h2 class="text-2xl font-semibold mb-4">Multi-Line Comments</h2>
+
+      <p class="mb-2">Example of a multi-line comment for explanation:</p>
+
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+/* The next statement will
+   print a welcome message */
+echo 'Welcome Home!';
+      </pre>
+
+      <p class="mb-2">Using multi-line comments to prevent a block of code from executing:</p>
+
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+/*
+echo 'Welcome to my home!';
+echo 'Mi casa su casa!';
+*/
+echo 'Hello!';
+      </pre>
+
+      <p class="text-lg mt-6">
+        Notes:
+      </p>
+      <ul class="list-disc list-inside">
+        <li>Single-line comments start with <code>//</code> or <code>#</code> and last until the end of the line.</li>
+        <li>Multi-line comments start with <code>/*</code> and end with <code>*/</code> and can span multiple lines.</li>
+      </ul>
+
+    </div>
+  </body>
+</html>

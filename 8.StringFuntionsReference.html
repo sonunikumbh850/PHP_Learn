@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PHP Learn - String Functions Reference</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <div class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-10">
+
+    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-[#4F5B93] mb-8">
+      PHP String Functions Reference
+    </h1>
+
+    <p class="text-lg sm:text-xl mb-6">
+      PHP includes a wide range of built-in string functions as part of its core, requiring no installation, and the following is a reference of commonly used string functions.
+    </p>
+
+    <div class="overflow-x-auto">
+      <table class="min-w-full bg-white border border-gray-300 rounded-lg">
+        <thead>
+          <tr class="bg-[#4F5B93] text-white">
+            <th class="py-3 px-6 text-left">Function</th>
+            <th class="py-3 px-6 text-left">Description</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-800">
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">addcslashes()</td>
+            <td class="py-3 px-6">Returns a string with backslashes in front of the specified characters</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">addslashes()</td>
+            <td class="py-3 px-6">Returns a string with backslashes in front of predefined characters</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">bin2hex()</td>
+            <td class="py-3 px-6">Converts a string of ASCII characters to hexadecimal values</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">chop()</td>
+            <td class="py-3 px-6">Removes whitespace or other characters from the right end of a string</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">chr()</td>
+            <td class="py-3 px-6">Returns a character from a specified ASCII value</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">chunk_split()</td>
+            <td class="py-3 px-6">Splits a string into a series of smaller parts</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">convert_cyr_string()</td>
+            <td class="py-3 px-6">Deprecated. Converts a string from one Cyrillic character-set to another</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">convert_uudecode()</td>
+            <td class="py-3 px-6">Decodes a uuencoded string</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">convert_uuencode()</td>
+            <td class="py-3 px-6">Encodes a string using the uuencode algorithm</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">count_chars()</td>
+            <td class="py-3 px-6">Returns information about characters used in a string</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">crc32()</td>
+            <td class="py-3 px-6">Calculates a 32-bit CRC for a string</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">crypt()</td>
+            <td class="py-3 px-6">One-way string hashing</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">echo()</td>
+            <td class="py-3 px-6">Outputs one or more strings</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">explode()</td>
+            <td class="py-3 px-6">Breaks a string into an array</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">fprintf()</td>
+            <td class="py-3 px-6">Writes a formatted string to a specified output stream</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">get_html_translation_table()</td>
+            <td class="py-3 px-6">Returns the translation table used by htmlspecialchars() and htmlentities()</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">hebrev()</td>
+            <td class="py-3 px-6">Converts Hebrew text to visual text</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">hebrevc()</td>
+            <td class="py-3 px-6">Deprecated. Converts Hebrew text to visual text and new lines (\n) into &lt;br&gt;</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">hex2bin()</td>
+            <td class="py-3 px-6">Converts a string of hexadecimal values to ASCII characters</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">html_entity_decode()</td>
+            <td class="py-3 px-6">Converts HTML entities to characters</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">htmlentities()</td>
+            <td class="py-3 px-6">Converts characters to HTML entities</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">htmlspecialchars_decode()</td>
+            <td class="py-3 px-6">Converts some predefined HTML entities to characters</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">htmlspecialchars()</td>
+            <td class="py-3 px-6">Converts some predefined characters to HTML entities</td>
+          </tr>
+          <!-- Continue adding the remaining functions in the same pattern -->
+        </tbody>
+      </table>
+    </div>
+
+    <p class="mt-6 text-gray-600">
+      Scroll horizontally on smaller screens to view all content. This table contains the most commonly used PHP string functions.
+    </p>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PHP Learn - Strings</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-100 text-gray-800">
+    <div class="max-w-4xl mx-auto p-4 sm:p-6 lg:p-10">
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-[#4F5B93] mb-8">
+        PHP Strings
+      </h1>
+
+      <p class="text-lg sm:text-xl leading-relaxed mb-6">
+       In PHP, a string is a sequence of characters, such as "Hello world!", and can be enclosed in either double or single quotes.
+      </p>
+
+      <p class="mb-2">Example:</p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+echo "Hello";
+echo 'Hello';
+      </pre>
+
+      <p class="text-lg sm:text-xl leading-relaxed mb-6">
+       In PHP, strings can be enclosed in either double or single quotes, but they behave differently: double-quoted strings substitute the values of variables and recognize special escaped characters such as \n, \r, and \t.
+      </p>
+
+      <p class="mb-2">Example:</p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = "John";
+echo "Hello $x"; // Returns Hello John
+      </pre>
+
+      <p class="text-lg sm:text-xl leading-relaxed mb-6">
+       In PHP, a single-quoted string does not replace variables and outputs the text exactly as written.
+      </p>
+
+      <p class="mb-2">Example:</p>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = "John";
+echo 'Hello $x'; // Returns Hello $x 
+      </pre>
+
+<!-- Table comparing single vs double quotes -->
+<h2 class="text-2xl font-semibold mb-4 mt-8">Single vs Double Quotes in PHP</h2>
+<div class="overflow-x-auto mb-8">
+  <table class="min-w-full bg-white border border-gray-300 rounded-lg">
+    <thead>
+      <tr class="bg-[#4F5B93] text-white">
+        <th class="py-3 px-6 text-left">Feature</th>
+        <th class="py-3 px-6 text-left">Single Quotes (' ')</th>
+        <th class="py-3 px-6 text-left">Double Quotes (" ")</th>
+      </tr>
+    </thead>
+    <tbody class="text-gray-800">
+      <tr class="border-t border-gray-300">
+        <td class="py-3 px-6">Variable Parsing</td>
+        <td class="py-3 px-6">Variables are treated literally (e.g., <code>$var</code> outputs <code>$var</code>)</td>
+        <td class="py-3 px-6">Variables are replaced with their values (e.g., <code>$var</code> outputs the variable's value)</td>
+      </tr>
+      <tr class="border-t border-gray-300 bg-gray-50">
+        <td class="py-3 px-6">Escape Sequences</td>
+        <td class="py-3 px-6">Supports only <code>\\</code> and <code>\'</code></td>
+        <td class="py-3 px-6">Supports many: <code>\n</code>, <code>\t</code>, <code>\r</code>, <code>\\</code>, <code>\$</code>, <code>\"</code>, etc.</td>
+      </tr>
+      <tr class="border-t border-gray-300">
+        <td class="py-3 px-6">Performance</td>
+        <td class="py-3 px-6">Slightly faster; no variable parsing required</td>
+        <td class="py-3 px-6">Slightly slower; PHP parses variables and escape sequences</td>
+      </tr>
+      <tr class="border-t border-gray-300 bg-gray-50">
+        <td class="py-3 px-6">Use Case</td>
+        <td class="py-3 px-6">Simple constant strings</td>
+        <td class="py-3 px-6">Strings containing variables or special formatting</td>
+      </tr>
+      <tr class="border-t border-gray-300">
+        <td class="py-3 px-6">Example</td>
+        <td class="py-3 px-6"><code>'Hello $name\n'</code> → outputs <code>Hello $name\n</code></td>
+        <td class="py-3 px-6"><code>"Hello $name\n"</code> → outputs <code>Hello John</code> (if <code>$name = 'John'</code>) followed by a newline</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Concatenation examples -->
+<p class="text-lg sm:text-xl leading-relaxed mb-6">
+  In PHP, two strings can be concatenated using the <code>.</code> operator.
+</p>
+<p class="mb-2">Example:</p>
+<pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = "Hello";
+$y = "World";
+$z = $x . $y;
+echo $z; // Outputs HelloWorld
+</pre>
+
+<p class="text-lg sm:text-xl leading-relaxed mb-6">
+  To include a space, add it explicitly:
+</p>
+<p class="mb-2">Example:</p>
+<pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = "Hello";
+$y = "World";
+$z = $x . " " . $y;
+echo $z; // Outputs Hello World
+</pre>
+
+<p class="text-lg sm:text-xl leading-relaxed mb-6">
+  Or, using double quotes with variables:
+</p>
+<p class="mb-2">Example:</p>
+<pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = "Hello";
+$y = "World";
+$z = "$x $y";
+echo $z; // Outputs Hello World
+</pre>
+
+    </div>
+  </body>
+</html>

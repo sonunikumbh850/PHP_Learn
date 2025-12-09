@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PHP Learn - Numbers</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <div class="max-w-4xl mx-auto p-4 sm:p-6 lg:p-10">
+
+    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-[#4F5B93] mb-8">
+      PHP Numbers
+    </h1>
+
+    <p class="text-lg sm:text-xl leading-relaxed mb-6">
+      In PHP, the main numeric types are <strong>integer</strong>, <strong>float</strong>, and <strong>numeric strings</strong>, with two additional types—Infinity and NaN. Numeric variables are created automatically when a value is assigned.
+    </p>
+
+    <p class="mb-2 font-semibold">Example:</p>
+    <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$a = 5;
+$b = 5.34;
+$c = "25";
+    </pre>
+
+    <p class="text-lg sm:text-xl leading-relaxed mb-6">
+      Use <code>var_dump()</code> to check the data type and value of a variable.
+    </p>
+
+    <p class="mb-2 font-semibold">Example:</p>
+    <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+var_dump($a);
+var_dump($b);
+var_dump($c);
+    </pre>
+
+    <p class="text-lg sm:text-xl leading-relaxed mb-6">
+      The <code>is_int()</code> function checks if a variable is an integer. Integers are non-decimal numbers such as 2, 256, -256.
+    </p>
+
+    <p class="mb-2 font-semibold">Example:</p>
+    <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = 5985;
+var_dump(is_int($x));
+
+$y = 59.85;
+var_dump(is_int($y));
+    </pre>
+
+    <p class="text-lg sm:text-xl leading-relaxed mb-6">
+      Integers have specific ranges depending on the system:
+      <ul class="list-disc pl-5 mt-2">
+        <li>32-bit: -2,147,483,648 to 2,147,483,647</li>
+        <li>64-bit: -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807</li>
+      </ul>
+      Values outside these limits are stored as floats. Integers can be decimal, hexadecimal (<code>0x</code>), octal (<code>0</code>), or binary (<code>0b</code>).
+    </p>
+
+    <p class="text-lg sm:text-xl leading-relaxed mb-6">
+      The <code>is_float()</code> function checks if a variable is a float. Floats contain a decimal point or use exponential form, e.g., 2.0, 10.358, 7.64E+5.
+    </p>
+
+    <p class="mb-2 font-semibold">Example:</p>
+    <pre class="bg-gray-900 text-green-400 p-4 rounded mb-6">
+$x = 10.365;
+var_dump(is_float($x));
+    </pre>
+
+    <p class="text-lg sm:text-xl leading-relaxed mb-6">
+      Floats can store values up to <code>1.7976931348623E+308</code> (platform dependent) with a precision of up to 14 digits. PHP provides float constants:
+    </p>
+
+    <div class="overflow-x-auto mb-6">
+      <table class="min-w-full bg-white border border-gray-300 rounded-lg">
+        <thead>
+          <tr class="bg-[#4F5B93] text-white">
+            <th class="py-3 px-6 text-left">Constant</th>
+            <th class="py-3 px-6 text-left">Description</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-800">
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">PHP_INT_MAX</td>
+            <td class="py-3 px-6">Largest representable integer</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">PHP_INT_MIN</td>
+            <td class="py-3 px-6">Smallest representable integer</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">PHP_INT_SIZE</td>
+            <td class="py-3 px-6">Size of an integer in bytes</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">PHP_FLOAT_MAX</td>
+            <td class="py-3 px-6">Largest representable float</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">PHP_FLOAT_MIN</td>
+            <td class="py-3 px-6">Smallest positive float</td>
+          </tr>
+          <tr class="border-t border-gray-300 bg-gray-50">
+            <td class="py-3 px-6">PHP_FLOAT_DIG</td>
+            <td class="py-3 px-6">Digits of precision for float conversion</td>
+          </tr>
+          <tr class="border-t border-gray-300">
+            <td class="py-3 px-6">PHP_FLOAT_EPSILON</td>
+            <td class="py-3 px-6">Smallest float x such that x + 1.0 != 1.0</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="text-gray-600">
+      PHP automatically handles numeric types and provides functions to check types, perform arithmetic, and handle numeric constants efficiently.
+    </p>
+
+  </div>
+</body>
+</html>
